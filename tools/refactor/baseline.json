@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T05:26:40+00:00",
-  "kitVersion": "1.60.0",
+  "generatedAt": "2026-12-06T01:48:21+00:00",
+  "kitVersion": "1.61.0",
   "score": {
     "overall": 100.0,
     "groups": [
@@ -275,7 +275,9 @@
       "clones": 0,
       "duplicatedLines": 0,
       "totalLines": 2535,
-      "duplicatedPercentage": 0.0
+      "duplicatedPercentage": 0.0,
+      "carriedFromBaseline": true,
+      "skipped": "npx --yes jscpd@5.4.3 wrote no report (exit 1: /root/.npm/_npx/696c6926f7e36a59/node_modules/jscpd/run-jscpd.js:24)"
     },
     "naming": {
       "bannedAbbreviationHits": 0,
@@ -991,7 +993,9 @@
         "clones": 0,
         "duplicatedLines": 0,
         "totalLines": 2535,
-        "duplicatedPercentage": 0.0
+        "duplicatedPercentage": 0.0,
+        "carriedFromBaseline": true,
+        "skipped": "npx --yes jscpd@5.4.3 wrote no report (exit 1: /root/.npm/_npx/696c6926f7e36a59/node_modules/jscpd/run-jscpd.js:24)"
       },
       "offenders": []
     }

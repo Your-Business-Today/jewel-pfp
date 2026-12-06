@@ -1,6 +1,6 @@
 # Refactor audit
 
-Generated 2026-11-28 05:26 UTC.
+Generated 2026-12-06 01:48 UTC.
 
 ## Headline
 
@@ -59,7 +59,7 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | functionShape | limit: 30, functionsOverLimit: 0, totalFunctions: 15, elseBlocks: 0, ifBlocks: 64, measurementIsHeuristic: True |
 | functionNames | overlongFunctionNames: 0, maxWords: 5, maxLength: 40 |
 | accessorNames | gluedAccessorNames: 0, measurementIsHeuristic: True |
-| duplication | clones: 0, duplicatedLines: 0, totalLines: 2535, duplicatedPercentage: 0.0 |
+| duplication | clones: 0, duplicatedLines: 0, totalLines: 2535, duplicatedPercentage: 0.0, carriedFromBaseline: True, skipped: npx --yes jscpd@5.4.3 wrote no report (exit 1: /root/.npm/_npx/696c6926f7e36a59/node_modules/jscpd/run-jscpd.js:24) |
 | naming | bannedAbbreviationHits: 0, unprefixedBooleans: 1 |
 | comments | explanatoryCommentLines: 0, filesWithComments: 0, taskMarkers: 0 |
 | magicValues | inlineHexColours: 0, inlineStyleAttributes: 0, repeatedStringLiterals: 0 |
@@ -81,7 +81,7 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | fileLength.worstFileLines | 0 | 0 | held |
 | functionShape.functionsOverLimit | 0 | 0 | held |
 | functionShape.elseBlocks | 0 | 0 | held |
-| duplication.duplicatedPercentage | 0.0 | 0.0 | held |
+| duplication.duplicatedPercentage | 0.0 | 0.0 | — |
 | comments.explanatoryCommentLines | 0 | 0 | held |
 | magicValues.inlineHexColours | 0 | 0 | held |
 | inventory.orphanComponents | 0 | 0 | held |
