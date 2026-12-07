@@ -26,14 +26,14 @@ export function serviceFromForm(form) {
 }
 
 export function builtInServiceRows() {
-  return services.map((service) => ({
-    slug: service.slug,
-    title: service.title,
-    summary: service.summary,
-    detail: service.detail,
-    points: service.points,
-    cta_label: service.cta?.label ?? '',
-    cta_href: service.cta?.href ?? ''
+  return services.map(({ slug, title, summary, detail, points, cta }) => ({
+    slug,
+    title,
+    summary,
+    detail,
+    points,
+    cta_label: cta?.label ?? '',
+    cta_href: cta?.href ?? ''
   }));
 }
 

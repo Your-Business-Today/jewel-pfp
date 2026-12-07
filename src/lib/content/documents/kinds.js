@@ -1,5 +1,6 @@
 import { textLimits } from '../limits.js';
-import { blocksFromText, textFromBlocks } from './blockText.js';
+import { blocksFromText } from './blockText.js';
+import { textFromBlocks } from './textFromBlocks.js';
 
 export const documentKinds = {
   line: 'line',

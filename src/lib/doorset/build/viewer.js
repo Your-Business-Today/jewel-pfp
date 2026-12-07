@@ -1,10 +1,11 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import { cylinder, metal } from '../meshes.js';
 import { palette } from '../palette.js';
 import { createPart } from '../parts.js';
 import { depths, leaf } from '../measures.js';
 import { doorTypes } from '../doorTypes.js';
 import { leafMotion } from './leaf.js';
+import { quarterTurn } from '../angles.js';
 
 const viewerHeight = 1.5;
 const viewerRadius = 0.008;
@@ -14,7 +15,7 @@ const doorsWithViewers = [doorTypes.flush, doorTypes.board];
 /** @param {number} radius @param {number} length @param {number} colour @param {object} [finish] */
 function throughTheLeaf(radius, length, colour, finish) {
   const mesh = cylinder(radius, length, colour, finish);
-  mesh.rotation.x = Math.PI / 2;
+  mesh.rotateX(quarterTurn);
   return mesh;
 }
 

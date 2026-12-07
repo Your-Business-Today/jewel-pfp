@@ -1,8 +1,9 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import * as THREE from 'three';
 import { palette } from './palette.js';
 import { buildDoorset } from './assembly.js';
-import { explodeParts, highlightParts, showChoices } from './parts.js';
+import { explodeParts, showChoices } from './parts.js';
+import { highlightParts } from './highlight.js';
 import { doorTypes } from './doorTypes.js';
 import { sealConfigurations } from './seals.js';
 import { addLighting, disposeOf } from './stage.js';

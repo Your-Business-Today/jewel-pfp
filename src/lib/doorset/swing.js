@@ -1,4 +1,4 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import * as THREE from 'three';
 import { alignRod } from './meshes.js';
 import { depths, edges, gaps } from './measures.js';
@@ -18,7 +18,8 @@ const flatDistance = (from, to) => Math.hypot(to.x - from.x, to.z - from.z);
 function elbowBetween(spindle, motion) {
   const mainArmReach = flatDistance(motion.spindle, motion.elbow);
   const forearmReach = flatDistance(motion.elbow, motion.shoe);
-  const toShoe = new THREE.Vector2(motion.shoe.x - spindle.x, motion.shoe.z - spindle.z);
+  const { shoe } = motion;
+  const toShoe = new THREE.Vector2(shoe.x - spindle.x, shoe.z - spindle.z);
   const reach = toShoe.length();
   const along = (mainArmReach ** 2 - forearmReach ** 2 + reach ** 2) / (2 * reach);
   const across = Math.sqrt(Math.max(0, mainArmReach ** 2 - along ** 2));
@@ -32,9 +33,11 @@ function elbowBetween(spindle, motion) {
 
 function moveCloser(motion, angle) {
   const spindle = aroundHinge(motion.spindle, angle);
-  motion.body.position.copy(aroundHinge(motion.bodyAt, angle));
-  motion.body.rotation.y = angle;
-  motion.cap.position.copy(aroundHinge(motion.capAt, angle));
+  const { body, cap } = motion;
+  const { rotation } = body;
+  body.position.copy(aroundHinge(motion.bodyAt, angle));
+  rotation.y = angle;
+  cap.position.copy(aroundHinge(motion.capAt, angle));
   const elbow = elbowBetween(spindle, motion);
   alignRod(motion.mainArm, spindle, elbow);
   alignRod(motion.forearm, elbow, motion.shoe);
@@ -46,7 +49,8 @@ export function swingParts(parts, angle) {
   for (const part of parts) {
     if (part.motion) moveCloser(part.motion, angle);
     if (!leafBorneKeys.has(part.key)) continue;
-    part.group.rotation.y = angle;
-    part.group.position.add(offset);
+    const { rotation, position } = part.group;
+    rotation.y = angle;
+    position.add(offset);
   }
 }
