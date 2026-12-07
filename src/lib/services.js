@@ -1,7 +1,3 @@
-/**
- * Core service data shared by the homepage and services page.
- * Order matters — it drives the 01–06 numbering.
- */
 export const services = [
   {
     slug: 'fire-door-surveying',
@@ -95,39 +91,3 @@ export const services = [
     ]
   }
 ];
-
-export const accreditations = [
-  { name: 'BM TRADA', role: 'Third-party certification — fire', href: 'https://www.bmtrada.com/certification-services/third-party-certification-fire' },
-  { name: 'Bluesky Certification', role: 'Fire door maintenance & inspection certification', href: 'https://www.blueskycert.com/' },
-  { name: 'BSI', role: 'Member', href: 'https://www.bsigroup.com/en-GB/products-and-services/standards-services/bsi-membership/' },
-  { name: 'Fire Protection Association', role: 'Member', href: 'https://www.thefpa.co.uk/' },
-  { name: 'Fire Industry Association', role: 'Member', href: 'https://www.fia.uk.com/' },
-  { name: 'SafeContractor', role: 'Approved — health & safety', href: 'https://www.safecontractor.com/' },
-  { name: 'Onetrace', role: 'Digital compliance & traceability', href: 'https://onetrace.cloud/' },
-  { name: 'FireAware', role: 'Certified', href: 'https://fireaware.org/' }
-];
-
-export const site = {
-  url: 'https://www.jewelpfp.co.uk',
-  name: 'Jewel Passive Fire Protection'
-};
-
-export const contact = {
-  email: 'info@jewelpfp.co.uk',
-  phone: '0208 109 1013',
-  mobile: '07354 744517',
-  booking: '/book',
-  area: 'Epsom · London · South East',
-  socials: [
-    { name: 'Instagram', href: 'https://www.instagram.com/jewelpfpltd' },
-    { name: 'LinkedIn', href: 'https://www.linkedin.com/company/jewel-passive-fire-protection' },
-    { name: 'Facebook', href: 'https://www.facebook.com/Jewelpassivefireprotection/' }
-  ]
-};
-
-export const company = {
-  name: 'Jewel Passive Fire Protection Ltd',
-  address: 'Argent House, 175 Hook Rise South, Surbiton KT6 7LD',
-  companyNumber: '12340720',
-  vatNumber: '350 9263 03'
-};

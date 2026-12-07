@@ -1,4 +1,4 @@
-import { contact } from '$lib/services.js';
+import { contact } from '$lib/company.js';
 
 /** @param {Record<string, string>} details */
 export function contactFrom(details) {

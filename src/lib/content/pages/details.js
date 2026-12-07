@@ -1,4 +1,4 @@
-import { company, contact } from '$lib/services.js';
+import { company, contact } from '$lib/company.js';
 import { line, link, paragraph } from './fields.js';
 
 const socialLink = Object.fromEntries(contact.socials.map((social) => [social.name, social.href]));
