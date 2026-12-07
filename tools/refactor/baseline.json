@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-06T01:48:21+00:00",
+  "generatedAt": "2026-12-07T04:37:09+00:00",
   "kitVersion": "1.61.0",
   "score": {
-    "overall": 100.0,
+    "overall": 96.4,
     "groups": [
       {
         "group": "Standard baseline checks",
-        "score": 100.0,
+        "score": 97.5,
         "weight": 60
       },
       {
         "group": "Design pattern file count",
-        "score": null,
-        "weight": 0
+        "score": 100.0,
+        "weight": 10
       },
       {
         "group": "Prose",
-        "score": 100.0,
+        "score": 91.5,
         "weight": 20
       },
       {
@@ -39,9 +39,9 @@
         "zeroAt": 0.5,
         "unit": "files",
         "isMeasured": true,
-        "offenders": 0,
-        "measuredAgainst": 77,
-        "score": 100.0
+        "offenders": 1,
+        "measuredAgainst": 213,
+        "score": 99.1
       },
       {
         "key": "worstFile",
@@ -51,9 +51,9 @@
         "zeroAt": 9,
         "unit": "",
         "isMeasured": true,
-        "offenders": 0.0,
+        "offenders": 0.33,
         "measuredAgainst": 1,
-        "score": 100.0
+        "score": 96.3
       },
       {
         "key": "functionsOverLimit",
@@ -63,9 +63,9 @@
         "zeroAt": 0.25,
         "unit": "functions",
         "isMeasured": true,
-        "offenders": 0,
-        "measuredAgainst": 15,
-        "score": 100.0
+        "offenders": 2,
+        "measuredAgainst": 250,
+        "score": 96.8
       },
       {
         "key": "elseBlocks",
@@ -76,7 +76,7 @@
         "unit": "branches",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 64,
+        "measuredAgainst": 146,
         "score": 100.0
       },
       {
@@ -99,9 +99,9 @@
         "zeroAt": 50,
         "unit": "thousand lines",
         "isMeasured": true,
-        "offenders": 0,
-        "measuredAgainst": 2.4,
-        "score": 100.0
+        "offenders": 28,
+        "measuredAgainst": 6.96,
+        "score": 91.9
       },
       {
         "key": "magicValues",
@@ -112,7 +112,7 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 2.4,
+        "measuredAgainst": 6.96,
         "score": 100.0
       },
       {
@@ -124,7 +124,7 @@
         "unit": "components and functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 70,
+        "measuredAgainst": 305,
         "score": 100.0
       },
       {
@@ -135,9 +135,9 @@
         "zeroAt": 30,
         "unit": "thousand lines",
         "isMeasured": true,
-        "offenders": 0,
-        "measuredAgainst": 2.4,
-        "score": 100.0
+        "offenders": 35,
+        "measuredAgainst": 6.96,
+        "score": 83.2
       },
       {
         "key": "deepIndentation",
@@ -148,7 +148,7 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 2.4,
+        "measuredAgainst": 6.96,
         "score": 100.0
       },
       {
@@ -160,7 +160,7 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 15,
+        "measuredAgainst": 250,
         "score": 100.0
       },
       {
@@ -170,9 +170,10 @@
         "weight": 10,
         "zeroAt": 0.5,
         "unit": "predicted files",
-        "isMeasured": false,
+        "isMeasured": true,
         "offenders": 0,
-        "score": null
+        "measuredAgainst": 13,
+        "score": 100.0
       },
       {
         "key": "entityFileCounts",
@@ -193,9 +194,9 @@
         "zeroAt": 0.25,
         "unit": "branches",
         "isMeasured": true,
-        "offenders": 0,
-        "measuredAgainst": 64,
-        "score": 100.0
+        "offenders": 7,
+        "measuredAgainst": 146,
+        "score": 80.8
       },
       {
         "key": "literalComparisons",
@@ -205,9 +206,9 @@
         "zeroAt": 0.25,
         "unit": "branches",
         "isMeasured": true,
-        "offenders": 0,
-        "measuredAgainst": 64,
-        "score": 100.0
+        "offenders": 1,
+        "measuredAgainst": 146,
+        "score": 97.3
       },
       {
         "key": "gluedAccessors",
@@ -218,7 +219,7 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 15,
+        "measuredAgainst": 250,
         "score": 100.0
       },
       {
@@ -248,18 +249,18 @@
   "summaries": {
     "fileLength": {
       "limit": 100,
-      "filesOverLimit": 0,
-      "totalFiles": 77,
-      "totalLines": 2404,
-      "worstFileLines": 0,
-      "worstFileTimesOverLimit": 0.0
+      "filesOverLimit": 1,
+      "totalFiles": 213,
+      "totalLines": 6955,
+      "worstFileLines": 133,
+      "worstFileTimesOverLimit": 0.33
     },
     "functionShape": {
       "limit": 30,
-      "functionsOverLimit": 0,
-      "totalFunctions": 15,
+      "functionsOverLimit": 2,
+      "totalFunctions": 250,
       "elseBlocks": 0,
-      "ifBlocks": 64,
+      "ifBlocks": 146,
       "measurementIsHeuristic": true
     },
     "functionNames": {
@@ -274,18 +275,16 @@
     "duplication": {
       "clones": 0,
       "duplicatedLines": 0,
-      "totalLines": 2535,
-      "duplicatedPercentage": 0.0,
-      "carriedFromBaseline": true,
-      "skipped": "npx --yes jscpd@5.4.3 wrote no report (exit 1: /root/.npm/_npx/696c6926f7e36a59/node_modules/jscpd/run-jscpd.js:24)"
+      "totalLines": 6848,
+      "duplicatedPercentage": 0.0
     },
     "naming": {
       "bannedAbbreviationHits": 0,
-      "unprefixedBooleans": 1
+      "unprefixedBooleans": 5
     },
     "comments": {
-      "explanatoryCommentLines": 0,
-      "filesWithComments": 0,
+      "explanatoryCommentLines": 28,
+      "filesWithComments": 28,
       "taskMarkers": 0
     },
     "magicValues": {
@@ -294,23 +293,23 @@
       "repeatedStringLiterals": 0
     },
     "prose": {
-      "longMemberChainLines": 0,
+      "longMemberChainLines": 35,
       "deeplyIndentedLines": 0,
-      "overlongLines": 12,
+      "overlongLines": 192,
       "measurementIsHeuristic": true
     },
     "conditions": {
-      "tangledConditionLines": 0,
-      "literalComparisonLines": 0,
+      "tangledConditionLines": 7,
+      "literalComparisonLines": 1,
       "measurementIsHeuristic": true
     },
     "orphans": {
       "orphanFunctions": 0,
-      "functionsExamined": 15
+      "functionsExamined": 250
     },
     "designPatterns": {
-      "roleFamilies": 2,
-      "predictedFiles": 0,
+      "roleFamilies": 5,
+      "predictedFiles": 13,
       "predictedFilesMissing": 0,
       "entities": 0,
       "entitiesOutOfRange": 0,
@@ -351,25 +350,43 @@
       "name": "fileLength",
       "summary": {
         "limit": 100,
-        "filesOverLimit": 0,
-        "totalFiles": 77,
-        "totalLines": 2404,
-        "worstFileLines": 0,
-        "worstFileTimesOverLimit": 0.0
+        "filesOverLimit": 1,
+        "totalFiles": 213,
+        "totalLines": 6955,
+        "worstFileLines": 133,
+        "worstFileTimesOverLimit": 0.33
       },
-      "offenders": []
+      "offenders": [
+        {
+          "file": "src/lib/services.js",
+          "lines": 133
+        }
+      ]
     },
     "functionShape": {
       "name": "functionShape",
       "summary": {
         "limit": 30,
-        "functionsOverLimit": 0,
-        "totalFunctions": 15,
+        "functionsOverLimit": 2,
+        "totalFunctions": 250,
         "elseBlocks": 0,
-        "ifBlocks": 64,
+        "ifBlocks": 146,
         "measurementIsHeuristic": true
       },
-      "offenders": []
+      "offenders": [
+        {
+          "file": "src/lib/doorset/scene.js",
+          "lines": 76,
+          "name": "createDoorsetScene",
+          "line": 19
+        },
+        {
+          "file": "src/lib/doorset/orbit.js",
+          "lines": 46,
+          "name": "createOrbit",
+          "line": 13
+        }
+      ]
     },
     "functionNames": {
       "name": "functionNames",
@@ -392,7 +409,7 @@
       "name": "naming",
       "summary": {
         "bannedAbbreviationHits": 0,
-        "unprefixedBooleans": 1
+        "unprefixedBooleans": 5
       },
       "offenders": {
         "abbreviations": [],
@@ -401,6 +418,26 @@
             "file": "src/lib/components/layout/SiteHeader.svelte",
             "line": 6,
             "name": "menuOpen"
+          },
+          {
+            "file": "src/lib/content/lists.js",
+            "line": 9,
+            "name": "visible"
+          },
+          {
+            "file": "src/lib/content/lists.js",
+            "line": 10,
+            "name": "visible"
+          },
+          {
+            "file": "src/lib/server/admin/orderedList.js",
+            "line": 5,
+            "name": "visible"
+          },
+          {
+            "file": "src/lib/server/content/siteContent.js",
+            "line": 21,
+            "name": "visible"
           }
         ]
       }
@@ -408,8 +445,8 @@
     "comments": {
       "name": "comments",
       "summary": {
-        "explanatoryCommentLines": 0,
-        "filesWithComments": 0,
+        "explanatoryCommentLines": 28,
+        "filesWithComments": 28,
         "taskMarkers": 0
       },
       "offenders": []
@@ -430,13 +467,154 @@
     "prose": {
       "name": "prose",
       "summary": {
-        "longMemberChainLines": 0,
+        "longMemberChainLines": 35,
         "deeplyIndentedLines": 0,
-        "overlongLines": 12,
+        "overlongLines": 192,
         "measurementIsHeuristic": true
       },
       "offenders": {
-        "memberChains": [],
+        "memberChains": [
+          {
+            "file": "src/hooks.server.js",
+            "line": 10
+          },
+          {
+            "file": "src/lib/content/documents/blockText.js",
+            "line": 84
+          },
+          {
+            "file": "src/lib/doorset/build/chain.js",
+            "line": 20
+          },
+          {
+            "file": "src/lib/doorset/build/fixings.js",
+            "line": 16
+          },
+          {
+            "file": "src/lib/doorset/build/fixings.js",
+            "line": 19
+          },
+          {
+            "file": "src/lib/doorset/build/hiddenDetail.js",
+            "line": 33
+          },
+          {
+            "file": "src/lib/doorset/build/knocker.js",
+            "line": 17
+          },
+          {
+            "file": "src/lib/doorset/build/lever.js",
+            "line": 24
+          },
+          {
+            "file": "src/lib/doorset/build/lever.js",
+            "line": 31
+          },
+          {
+            "file": "src/lib/doorset/build/viewer.js",
+            "line": 17
+          },
+          {
+            "file": "src/lib/doorset/focus.js",
+            "line": 21
+          },
+          {
+            "file": "src/lib/doorset/meshes.js",
+            "line": 23
+          },
+          {
+            "file": "src/lib/doorset/meshes.js",
+            "line": 27
+          },
+          {
+            "file": "src/lib/doorset/meshes.js",
+            "line": 29
+          },
+          {
+            "file": "src/lib/doorset/orbit.js",
+            "line": 25
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 26
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 31
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 48
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 58
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 85
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 88
+          },
+          {
+            "file": "src/lib/doorset/parts.js",
+            "line": 89
+          },
+          {
+            "file": "src/lib/doorset/picker.js",
+            "line": 24
+          },
+          {
+            "file": "src/lib/doorset/picker.js",
+            "line": 26
+          },
+          {
+            "file": "src/lib/doorset/swing.js",
+            "line": 21
+          },
+          {
+            "file": "src/lib/doorset/swing.js",
+            "line": 35
+          },
+          {
+            "file": "src/lib/doorset/swing.js",
+            "line": 36
+          },
+          {
+            "file": "src/lib/doorset/swing.js",
+            "line": 37
+          },
+          {
+            "file": "src/lib/doorset/swing.js",
+            "line": 49
+          },
+          {
+            "file": "src/lib/doorset/swing.js",
+            "line": 50
+          },
+          {
+            "file": "src/lib/server/admin/guard.js",
+            "line": 31
+          },
+          {
+            "file": "src/lib/server/content/serviceRows.js",
+            "line": 35
+          },
+          {
+            "file": "src/lib/server/content/serviceRows.js",
+            "line": 36
+          },
+          {
+            "file": "src/lib/server/enquiries/enquiryEmailBody.js",
+            "line": 35
+          },
+          {
+            "file": "src/routes/admin/services/+page.server.js",
+            "line": 11
+          }
+        ],
         "deepIndentation": [],
         "overlongLines": [
           {
@@ -486,6 +664,158 @@
           {
             "file": "src/routes/door-explainer/+page.svelte",
             "line": 70
+          },
+          {
+            "file": "src/lib/beforeYouBuy/content.js",
+            "line": 7
+          },
+          {
+            "file": "src/lib/beforeYouBuy/content.js",
+            "line": 23
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 11
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 12
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 13
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 14
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 20
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 21
+          },
+          {
+            "file": "src/lib/booking/approvals.js",
+            "line": 22
+          },
+          {
+            "file": "src/lib/booking/checkoutTicks.js",
+            "line": 16
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 5
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 6
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 7
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 8
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 9
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 10
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 11
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 12
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 18
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 19
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 20
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 21
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 22
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 23
+          },
+          {
+            "file": "src/lib/booking/faq.js",
+            "line": 24
+          },
+          {
+            "file": "src/lib/booking/process.js",
+            "line": 4
+          },
+          {
+            "file": "src/lib/booking/process.js",
+            "line": 12
+          },
+          {
+            "file": "src/lib/booking/survey.js",
+            "line": 11
+          },
+          {
+            "file": "src/lib/booking/survey.js",
+            "line": 41
+          },
+          {
+            "file": "src/lib/booking/survey.js",
+            "line": 45
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 4
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 5
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 6
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 14
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 15
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 16
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 17
+          },
+          {
+            "file": "src/lib/booking/terms/booking.js",
+            "line": 18
           }
         ]
       }
@@ -493,28 +823,62 @@
     "conditions": {
       "name": "conditions",
       "summary": {
-        "tangledConditionLines": 0,
-        "literalComparisonLines": 0,
+        "tangledConditionLines": 7,
+        "literalComparisonLines": 1,
         "measurementIsHeuristic": true
       },
       "offenders": {
-        "tangled": [],
-        "literalComparisons": []
+        "tangled": [
+          {
+            "file": "src/hooks.server.js",
+            "line": 11
+          },
+          {
+            "file": "src/lib/content/documents/blockText.js",
+            "line": 51
+          },
+          {
+            "file": "src/lib/content/documents/blockText.js",
+            "line": 83
+          },
+          {
+            "file": "src/lib/content/documents/blockText.js",
+            "line": 84
+          },
+          {
+            "file": "src/lib/doorset/focus.js",
+            "line": 31
+          },
+          {
+            "file": "src/lib/server/admin/loginAttempts.js",
+            "line": 50
+          },
+          {
+            "file": "src/lib/server/content/pageTextStore.js",
+            "line": 24
+          }
+        ],
+        "literalComparisons": [
+          {
+            "file": "src/lib/server/admin/guard.js",
+            "line": 31
+          }
+        ]
       }
     },
     "orphans": {
       "name": "orphans",
       "summary": {
         "orphanFunctions": 0,
-        "functionsExamined": 15
+        "functionsExamined": 250
       },
       "offenders": []
     },
     "designPatterns": {
       "name": "designPatterns",
       "summary": {
-        "roleFamilies": 2,
-        "predictedFiles": 0,
+        "roleFamilies": 5,
+        "predictedFiles": 13,
         "predictedFilesMissing": 0,
         "entities": 0,
         "entitiesOutOfRange": 0,
@@ -523,10 +887,19 @@
       },
       "offenders": {
         "roleFamilies": {
+          "+page.server.js": 13,
           "+page.svelte": 19,
-          "list": 4
+          "door": 4,
+          "list": 5,
+          "text": 4
         },
-        "patterns": [],
+        "patterns": [
+          {
+            "pattern": "every +page.server.js has a +page.svelte",
+            "predicted": 13,
+            "missing": []
+          }
+        ],
         "missingPredictedFiles": [],
         "entityFileCounts": []
       }
@@ -926,8 +1299,8 @@
         {
           "area": "shared",
           "files": 95,
-          "sourceFiles": 0,
-          "sourceLines": 0
+          "sourceFiles": 95,
+          "sourceLines": 3181
         },
         {
           "area": "frontend",
@@ -938,8 +1311,8 @@
         {
           "area": "backend",
           "files": 40,
-          "sourceFiles": 0,
-          "sourceLines": 0
+          "sourceFiles": 40,
+          "sourceLines": 1360
         },
         {
           "area": "tests",
@@ -968,8 +1341,8 @@
         {
           "area": "api",
           "files": 1,
-          "sourceFiles": 0,
-          "sourceLines": 0
+          "sourceFiles": 1,
+          "sourceLines": 10
         }
       ]
     },
@@ -992,10 +1365,8 @@
       "summary": {
         "clones": 0,
         "duplicatedLines": 0,
-        "totalLines": 2535,
-        "duplicatedPercentage": 0.0,
-        "carriedFromBaseline": true,
-        "skipped": "npx --yes jscpd@5.4.3 wrote no report (exit 1: /root/.npm/_npx/696c6926f7e36a59/node_modules/jscpd/run-jscpd.js:24)"
+        "totalLines": 6848,
+        "duplicatedPercentage": 0.0
       },
       "offenders": []
     }

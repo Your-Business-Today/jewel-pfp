@@ -1,7 +1,8 @@
 {
   "sourceGlobs": [
     "src/**/*.ts",
-    "src/**/*.svelte"
+    "src/**/*.svelte",
+    "src/**/*.js"
   ],
   "excludeGlobs": [
     "**/node_modules/**",
@@ -95,7 +96,8 @@
     "indentWidth": 4,
     "indentedFileGlobs": [
       "src/**/*.ts",
-      "src/**/*.svelte"
+      "src/**/*.svelte",
+      "src/**/*.js"
     ]
   },
   "frameworkHandlers": {
