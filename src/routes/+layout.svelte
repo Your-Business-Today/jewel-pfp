@@ -5,7 +5,7 @@
   import '@fontsource/inter/latin-800.css';
   import '../app.css';
   import { page } from '$app/state';
-  import { site } from '$lib/services.js';
+  import { site } from '$lib/company.js';
   import SiteHeader from '$lib/components/layout/SiteHeader.svelte';
   import SiteFooter from '$lib/components/layout/SiteFooter.svelte';
   let { children, data } = $props();

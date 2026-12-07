@@ -1,10 +1,11 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import { block, cylinder, metal } from '../meshes.js';
 import { palette } from '../palette.js';
 import { createPart } from '../parts.js';
 import { depths, edges, heights, leaf } from '../measures.js';
 import { leafMotion } from './leaf.js';
 import { handleHeight } from './lever.js';
+import { quarterTurn } from '../angles.js';
 
 const label = { width: 0.06, depth: 0.025, thickness: 0.001, fromHingeEdge: 0.15 };
 const plug = { radius: 0.005, length: 0.012, height: 1.3 };
@@ -30,7 +31,7 @@ function buildCertificationPlug() {
   const part = partOnTheLeaf('certificationPlug');
   part.view = { turn: -Math.PI / 2, tilt: 0.1 };
   const plugMesh = cylinder(plug.radius, plug.length, palette.paint);
-  plugMesh.rotation.z = Math.PI / 2;
+  plugMesh.rotateZ(quarterTurn);
   part.add(plugMesh, edges.hinge + plug.length / 2 - 0.001, plug.height, depths.leafCentre);
   return part;
 }

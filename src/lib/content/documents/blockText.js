@@ -1,31 +1,12 @@
+import { entryPrefix, itemPrefix, tableEdge, withLead } from './blockMarks.js';
+
 /**
- * @typedef {{ lead?: string, text: string, items?: string[] }} NoticeEntry
- * @typedef {{ headings: string[], rows: string[][] }} NoticeTable
- * @typedef {{ lead?: string, text?: string, list?: NoticeEntry[], table?: NoticeTable }} NoticeBlock
+ * @typedef {import('./blockMarks.js').NoticeEntry} NoticeEntry
+ * @typedef {import('./blockMarks.js').NoticeBlock} NoticeBlock
  */
 
 const blankLines = /\n\s*\n/;
-const leadShape = /^\*\*(.+?)\*\*\s*/;
-const entryPrefix = '- ';
-const itemPrefix = '  - ';
-const tableEdge = '|';
 const tableEdges = /^\||\|$/g;
-const blockSeparator = '\n\n';
-
-/** @param {string} line */
-function withLead(line) {
-  const match = line.match(leadShape);
-  if (!match) return { text: line };
-  return { lead: match[1], text: line.slice(match[0].length) };
-}
-
-/** @param {{ lead?: string, text?: string }} part */
-function leadText(part) {
-  const text = part.text ?? '';
-  if (!part.lead) return text;
-  const lead = `**${part.lead}**`;
-  return text ? `${lead} ${text}` : lead;
-}
 
 /** @param {string} line */
 function cellsOf(line) {
@@ -38,6 +19,12 @@ function tableFrom(lines) {
   return { table: { headings, rows } };
 }
 
+/** @param {string} line */
+function entryFrom(line) {
+  const text = line.replace(entryPrefix, '').trim();
+  return withLead(text);
+}
+
 /**
  * @param {NoticeEntry[]} entries
  * @param {string} line
@@ -48,7 +35,8 @@ function addListLine(entries, line) {
     entry.items = [...(entry.items ?? []), line.slice(itemPrefix.length).trim()];
     return entries;
   }
-  if (line.startsWith(entryPrefix) || !entry) return [...entries, withLead(line.replace(entryPrefix, '').trim())];
+  const isNewEntry = line.startsWith(entryPrefix) || !entry;
+  if (isNewEntry) return [...entries, entryFrom(line)];
   entry.text = `${entry.text} ${line.trim()}`.trim();
   return entries;
 }
@@ -65,27 +53,4 @@ function blockFrom(lines) {
 export function blocksFromText(text) {
   const chunks = text.split(blankLines).filter((chunk) => chunk.trim());
   return chunks.map((chunk) => blockFrom(chunk.split('\n').map((line) => line.trimEnd())));
-}
-
-/** @param {NoticeEntry} entry */
-function entryText(entry) {
-  const items = (entry.items ?? []).map((item) => `${itemPrefix}${item}`);
-  return [`${entryPrefix}${leadText(entry)}`, ...items].join('\n');
-}
-
-/** @param {string[]} cells */
-function rowText(cells) {
-  return `${tableEdge} ${cells.join(` ${tableEdge} `)} ${tableEdge}`;
-}
-
-/** @param {NoticeBlock} block */
-function blockText(block) {
-  if (block.list) return block.list.map(entryText).join('\n');
-  if (block.table) return [block.table.headings, ...block.table.rows].map(rowText).join('\n');
-  return leadText(block);
-}
-
-/** @param {NoticeBlock[]} blocks */
-export function textFromBlocks(blocks) {
-  return (blocks ?? []).map(blockText).join(blockSeparator);
 }

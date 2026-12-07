@@ -1,4 +1,4 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import { block, cylinder, metal } from '../meshes.js';
 import { palette } from '../palette.js';
 import { createPart } from '../parts.js';

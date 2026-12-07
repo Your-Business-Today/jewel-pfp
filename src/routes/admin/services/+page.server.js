@@ -8,7 +8,8 @@ import { formText, textProblem } from '$lib/server/validation/formText.js';
 
 const badRequest = 400;
 const seeOther = 303;
-const titleRule = { label: serviceFields.title.label, limit: textLimits.line, isRequired: true };
+const titleField = serviceFields.title;
+const titleRule = { label: titleField.label, limit: textLimits.line, isRequired: true };
 
 export function load() {
   return readOrderedList(servicesTable);

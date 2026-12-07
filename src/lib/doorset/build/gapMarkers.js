@@ -1,4 +1,4 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import * as THREE from 'three';
 import { markerColours } from '../palette.js';
 import { depths, edges, fixingHeights, gaps, heights, leaf, surround } from '../measures.js';

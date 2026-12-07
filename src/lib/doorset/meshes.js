@@ -1,4 +1,4 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import * as THREE from 'three';
 import { palette } from './palette.js';
 
@@ -20,13 +20,12 @@ export function solid(geometry, colour, finish = {}) {
     emissive: palette.ink
   });
   const mesh = new THREE.Mesh(geometry, material);
-  mesh.userData.opacity = material.opacity;
   const edgeColour = finish.edge ?? palette.muted;
   const edgeMaterial = new THREE.LineBasicMaterial({ color: edgeColour, transparent: true, opacity: edgeOpacity });
   const outline = new THREE.LineSegments(new THREE.EdgesGeometry(geometry), edgeMaterial);
-  outline.userData.colour = edgeColour;
+  Object.assign(outline.userData, { colour: edgeColour });
   mesh.add(outline);
-  mesh.userData.outline = outline;
+  Object.assign(mesh.userData, { opacity: material.opacity, outline });
   return mesh;
 }
 

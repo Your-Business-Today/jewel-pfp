@@ -1,6 +1,7 @@
 const htmlEntities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const htmlSpecialCharacters = /[&<>"']/g;
 const emptyValue = '—';
+const siteHost = 'jewelpfp.co.uk';
 
 /** @param {string} value */
 function escapeHtml(value) {
@@ -32,5 +33,5 @@ export function enquiryHtml(enquiry) {
   return `<h2 style="font-family:Arial,sans-serif;">New website enquiry</h2>
 <table style="font-family:Arial,sans-serif;font-size:14px;">${rows}</table>
 <p style="font-family:Arial,sans-serif;font-size:14px;white-space:pre-wrap;border-left:3px solid #D7282E;padding-left:12px;">${escapeHtml(enquiry.message)}</p>
-<p style="font-family:Arial,sans-serif;font-size:12px;color:#999;">Sent from the jewelpfp.co.uk contact form. Reply to this email to answer ${escapeHtml(enquiry.name)} directly.</p>`;
+<p style="font-family:Arial,sans-serif;font-size:12px;color:#999;">Sent from the ${siteHost} contact form. Reply to this email to answer ${escapeHtml(enquiry.name)} directly.</p>`;
 }
