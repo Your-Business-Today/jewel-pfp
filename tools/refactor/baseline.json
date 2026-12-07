@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T04:37:09+00:00",
+  "generatedAt": "2026-12-07T04:45:10+00:00",
   "kitVersion": "1.61.0",
   "score": {
-    "overall": 96.4,
+    "overall": 100.0,
     "groups": [
       {
         "group": "Standard baseline checks",
-        "score": 97.5,
+        "score": 100.0,
         "weight": 60
       },
       {
@@ -16,7 +16,7 @@
       },
       {
         "group": "Prose",
-        "score": 91.5,
+        "score": 100.0,
         "weight": 20
       },
       {
@@ -39,9 +39,9 @@
         "zeroAt": 0.5,
         "unit": "files",
         "isMeasured": true,
-        "offenders": 1,
-        "measuredAgainst": 213,
-        "score": 99.1
+        "offenders": 0,
+        "measuredAgainst": 224,
+        "score": 100.0
       },
       {
         "key": "worstFile",
@@ -51,9 +51,9 @@
         "zeroAt": 9,
         "unit": "",
         "isMeasured": true,
-        "offenders": 0.33,
+        "offenders": 0.0,
         "measuredAgainst": 1,
-        "score": 96.3
+        "score": 100.0
       },
       {
         "key": "functionsOverLimit",
@@ -63,9 +63,9 @@
         "zeroAt": 0.25,
         "unit": "functions",
         "isMeasured": true,
-        "offenders": 2,
-        "measuredAgainst": 250,
-        "score": 96.8
+        "offenders": 0,
+        "measuredAgainst": 268,
+        "score": 100.0
       },
       {
         "key": "elseBlocks",
@@ -99,9 +99,9 @@
         "zeroAt": 50,
         "unit": "thousand lines",
         "isMeasured": true,
-        "offenders": 28,
-        "measuredAgainst": 6.96,
-        "score": 91.9
+        "offenders": 0,
+        "measuredAgainst": 7.13,
+        "score": 100.0
       },
       {
         "key": "magicValues",
@@ -112,7 +112,7 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 6.96,
+        "measuredAgainst": 7.13,
         "score": 100.0
       },
       {
@@ -124,7 +124,7 @@
         "unit": "components and functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 305,
+        "measuredAgainst": 323,
         "score": 100.0
       },
       {
@@ -135,9 +135,9 @@
         "zeroAt": 30,
         "unit": "thousand lines",
         "isMeasured": true,
-        "offenders": 35,
-        "measuredAgainst": 6.96,
-        "score": 83.2
+        "offenders": 0,
+        "measuredAgainst": 7.13,
+        "score": 100.0
       },
       {
         "key": "deepIndentation",
@@ -148,7 +148,7 @@
         "unit": "thousand lines",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 6.96,
+        "measuredAgainst": 7.13,
         "score": 100.0
       },
       {
@@ -160,7 +160,7 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 250,
+        "measuredAgainst": 268,
         "score": 100.0
       },
       {
@@ -194,9 +194,9 @@
         "zeroAt": 0.25,
         "unit": "branches",
         "isMeasured": true,
-        "offenders": 7,
+        "offenders": 0,
         "measuredAgainst": 146,
-        "score": 80.8
+        "score": 100.0
       },
       {
         "key": "literalComparisons",
@@ -206,9 +206,9 @@
         "zeroAt": 0.25,
         "unit": "branches",
         "isMeasured": true,
-        "offenders": 1,
+        "offenders": 0,
         "measuredAgainst": 146,
-        "score": 97.3
+        "score": 100.0
       },
       {
         "key": "gluedAccessors",
@@ -219,7 +219,7 @@
         "unit": "functions",
         "isMeasured": true,
         "offenders": 0,
-        "measuredAgainst": 250,
+        "measuredAgainst": 268,
         "score": 100.0
       },
       {
@@ -249,16 +249,16 @@
   "summaries": {
     "fileLength": {
       "limit": 100,
-      "filesOverLimit": 1,
-      "totalFiles": 213,
-      "totalLines": 6955,
-      "worstFileLines": 133,
-      "worstFileTimesOverLimit": 0.33
+      "filesOverLimit": 0,
+      "totalFiles": 224,
+      "totalLines": 7135,
+      "worstFileLines": 0,
+      "worstFileTimesOverLimit": 0.0
     },
     "functionShape": {
       "limit": 30,
-      "functionsOverLimit": 2,
-      "totalFunctions": 250,
+      "functionsOverLimit": 0,
+      "totalFunctions": 268,
       "elseBlocks": 0,
       "ifBlocks": 146,
       "measurementIsHeuristic": true
@@ -275,7 +275,7 @@
     "duplication": {
       "clones": 0,
       "duplicatedLines": 0,
-      "totalLines": 6848,
+      "totalLines": 7027,
       "duplicatedPercentage": 0.0
     },
     "naming": {
@@ -283,8 +283,8 @@
       "unprefixedBooleans": 5
     },
     "comments": {
-      "explanatoryCommentLines": 28,
-      "filesWithComments": 28,
+      "explanatoryCommentLines": 0,
+      "filesWithComments": 0,
       "taskMarkers": 0
     },
     "magicValues": {
@@ -293,19 +293,19 @@
       "repeatedStringLiterals": 0
     },
     "prose": {
-      "longMemberChainLines": 35,
+      "longMemberChainLines": 0,
       "deeplyIndentedLines": 0,
-      "overlongLines": 192,
+      "overlongLines": 194,
       "measurementIsHeuristic": true
     },
     "conditions": {
-      "tangledConditionLines": 7,
-      "literalComparisonLines": 1,
+      "tangledConditionLines": 0,
+      "literalComparisonLines": 0,
       "measurementIsHeuristic": true
     },
     "orphans": {
       "orphanFunctions": 0,
-      "functionsExamined": 250
+      "functionsExamined": 268
     },
     "designPatterns": {
       "roleFamilies": 5,
@@ -333,9 +333,9 @@
       "looserLimits": 0
     },
     "fileAreas": {
-      "totalFiles": 400,
+      "totalFiles": 411,
       "tooling": 126,
-      "shared": 95,
+      "shared": 106,
       "frontend": 83,
       "backend": 40,
       "tests": 21,
@@ -350,43 +350,25 @@
       "name": "fileLength",
       "summary": {
         "limit": 100,
-        "filesOverLimit": 1,
-        "totalFiles": 213,
-        "totalLines": 6955,
-        "worstFileLines": 133,
-        "worstFileTimesOverLimit": 0.33
+        "filesOverLimit": 0,
+        "totalFiles": 224,
+        "totalLines": 7135,
+        "worstFileLines": 0,
+        "worstFileTimesOverLimit": 0.0
       },
-      "offenders": [
-        {
-          "file": "src/lib/services.js",
-          "lines": 133
-        }
-      ]
+      "offenders": []
     },
     "functionShape": {
       "name": "functionShape",
       "summary": {
         "limit": 30,
-        "functionsOverLimit": 2,
-        "totalFunctions": 250,
+        "functionsOverLimit": 0,
+        "totalFunctions": 268,
         "elseBlocks": 0,
         "ifBlocks": 146,
         "measurementIsHeuristic": true
       },
-      "offenders": [
-        {
-          "file": "src/lib/doorset/scene.js",
-          "lines": 76,
-          "name": "createDoorsetScene",
-          "line": 19
-        },
-        {
-          "file": "src/lib/doorset/orbit.js",
-          "lines": 46,
-          "name": "createOrbit",
-          "line": 13
-        }
-      ]
+      "offenders": []
     },
     "functionNames": {
       "name": "functionNames",
@@ -436,7 +418,7 @@
           },
           {
             "file": "src/lib/server/content/siteContent.js",
-            "line": 21,
+            "line": 22,
             "name": "visible"
           }
         ]
@@ -445,8 +427,8 @@
     "comments": {
       "name": "comments",
       "summary": {
-        "explanatoryCommentLines": 28,
-        "filesWithComments": 28,
+        "explanatoryCommentLines": 0,
+        "filesWithComments": 0,
         "taskMarkers": 0
       },
       "offenders": []
@@ -467,154 +449,13 @@
     "prose": {
       "name": "prose",
       "summary": {
-        "longMemberChainLines": 35,
+        "longMemberChainLines": 0,
         "deeplyIndentedLines": 0,
-        "overlongLines": 192,
+        "overlongLines": 194,
         "measurementIsHeuristic": true
       },
       "offenders": {
-        "memberChains": [
-          {
-            "file": "src/hooks.server.js",
-            "line": 10
-          },
-          {
-            "file": "src/lib/content/documents/blockText.js",
-            "line": 84
-          },
-          {
-            "file": "src/lib/doorset/build/chain.js",
-            "line": 20
-          },
-          {
-            "file": "src/lib/doorset/build/fixings.js",
-            "line": 16
-          },
-          {
-            "file": "src/lib/doorset/build/fixings.js",
-            "line": 19
-          },
-          {
-            "file": "src/lib/doorset/build/hiddenDetail.js",
-            "line": 33
-          },
-          {
-            "file": "src/lib/doorset/build/knocker.js",
-            "line": 17
-          },
-          {
-            "file": "src/lib/doorset/build/lever.js",
-            "line": 24
-          },
-          {
-            "file": "src/lib/doorset/build/lever.js",
-            "line": 31
-          },
-          {
-            "file": "src/lib/doorset/build/viewer.js",
-            "line": 17
-          },
-          {
-            "file": "src/lib/doorset/focus.js",
-            "line": 21
-          },
-          {
-            "file": "src/lib/doorset/meshes.js",
-            "line": 23
-          },
-          {
-            "file": "src/lib/doorset/meshes.js",
-            "line": 27
-          },
-          {
-            "file": "src/lib/doorset/meshes.js",
-            "line": 29
-          },
-          {
-            "file": "src/lib/doorset/orbit.js",
-            "line": 25
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 26
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 31
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 48
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 58
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 85
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 88
-          },
-          {
-            "file": "src/lib/doorset/parts.js",
-            "line": 89
-          },
-          {
-            "file": "src/lib/doorset/picker.js",
-            "line": 24
-          },
-          {
-            "file": "src/lib/doorset/picker.js",
-            "line": 26
-          },
-          {
-            "file": "src/lib/doorset/swing.js",
-            "line": 21
-          },
-          {
-            "file": "src/lib/doorset/swing.js",
-            "line": 35
-          },
-          {
-            "file": "src/lib/doorset/swing.js",
-            "line": 36
-          },
-          {
-            "file": "src/lib/doorset/swing.js",
-            "line": 37
-          },
-          {
-            "file": "src/lib/doorset/swing.js",
-            "line": 49
-          },
-          {
-            "file": "src/lib/doorset/swing.js",
-            "line": 50
-          },
-          {
-            "file": "src/lib/server/admin/guard.js",
-            "line": 31
-          },
-          {
-            "file": "src/lib/server/content/serviceRows.js",
-            "line": 35
-          },
-          {
-            "file": "src/lib/server/content/serviceRows.js",
-            "line": 36
-          },
-          {
-            "file": "src/lib/server/enquiries/enquiryEmailBody.js",
-            "line": 35
-          },
-          {
-            "file": "src/routes/admin/services/+page.server.js",
-            "line": 11
-          }
-        ],
+        "memberChains": [],
         "deepIndentation": [],
         "overlongLines": [
           {
@@ -823,54 +664,20 @@
     "conditions": {
       "name": "conditions",
       "summary": {
-        "tangledConditionLines": 7,
-        "literalComparisonLines": 1,
+        "tangledConditionLines": 0,
+        "literalComparisonLines": 0,
         "measurementIsHeuristic": true
       },
       "offenders": {
-        "tangled": [
-          {
-            "file": "src/hooks.server.js",
-            "line": 11
-          },
-          {
-            "file": "src/lib/content/documents/blockText.js",
-            "line": 51
-          },
-          {
-            "file": "src/lib/content/documents/blockText.js",
-            "line": 83
-          },
-          {
-            "file": "src/lib/content/documents/blockText.js",
-            "line": 84
-          },
-          {
-            "file": "src/lib/doorset/focus.js",
-            "line": 31
-          },
-          {
-            "file": "src/lib/server/admin/loginAttempts.js",
-            "line": 50
-          },
-          {
-            "file": "src/lib/server/content/pageTextStore.js",
-            "line": 24
-          }
-        ],
-        "literalComparisons": [
-          {
-            "file": "src/lib/server/admin/guard.js",
-            "line": 31
-          }
-        ]
+        "tangled": [],
+        "literalComparisons": []
       }
     },
     "orphans": {
       "name": "orphans",
       "summary": {
         "orphanFunctions": 0,
-        "functionsExamined": 250
+        "functionsExamined": 268
       },
       "offenders": []
     },
@@ -1278,9 +1085,9 @@
     "fileAreas": {
       "name": "fileAreas",
       "summary": {
-        "totalFiles": 400,
+        "totalFiles": 411,
         "tooling": 126,
-        "shared": 95,
+        "shared": 106,
         "frontend": 83,
         "backend": 40,
         "tests": 21,
@@ -1298,9 +1105,9 @@
         },
         {
           "area": "shared",
-          "files": 95,
-          "sourceFiles": 95,
-          "sourceLines": 3181
+          "files": 106,
+          "sourceFiles": 106,
+          "sourceLines": 3347
         },
         {
           "area": "frontend",
@@ -1312,7 +1119,7 @@
           "area": "backend",
           "files": 40,
           "sourceFiles": 40,
-          "sourceLines": 1360
+          "sourceLines": 1374
         },
         {
           "area": "tests",
@@ -1365,7 +1172,7 @@
       "summary": {
         "clones": 0,
         "duplicatedLines": 0,
-        "totalLines": 6848,
+        "totalLines": 7027,
         "duplicatedPercentage": 0.0
       },
       "offenders": []
