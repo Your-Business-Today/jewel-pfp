@@ -38,6 +38,11 @@ export async function minutesLockedOut(ip) {
   }
 }
 
+async function forgetOldAttempts() {
+  const retentionCutoff = isoTimeAgo(retentionDays * millisecondsPerDay);
+  await deleteRowsWhere(attemptsTable, `attempted_at=lt.${retentionCutoff}`);
+}
+
 /**
  * @param {string} ip
  * @param {string} username
@@ -47,7 +52,7 @@ export async function recordLoginAttempt(ip, username, isSuccess) {
   if (!isDatabaseConfigured()) return;
   try {
     await insertRows(attemptsTable, { ip: ip.slice(0, columnLength), username: username.slice(0, columnLength), success: isSuccess });
-    if (isSuccess) await deleteRowsWhere(attemptsTable, `attempted_at=lt.${isoTimeAgo(retentionDays * millisecondsPerDay)}`);
+    if (isSuccess) await forgetOldAttempts();
   } catch (error) {
     console.error('Admin login rate limiting could not record an attempt', error);
   }

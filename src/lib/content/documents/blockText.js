@@ -38,6 +38,12 @@ function tableFrom(lines) {
   return { table: { headings, rows } };
 }
 
+/** @param {string} line */
+function entryFrom(line) {
+  const text = line.replace(entryPrefix, '').trim();
+  return withLead(text);
+}
+
 /**
  * @param {NoticeEntry[]} entries
  * @param {string} line
@@ -48,7 +54,8 @@ function addListLine(entries, line) {
     entry.items = [...(entry.items ?? []), line.slice(itemPrefix.length).trim()];
     return entries;
   }
-  if (line.startsWith(entryPrefix) || !entry) return [...entries, withLead(line.replace(entryPrefix, '').trim())];
+  const isNewEntry = line.startsWith(entryPrefix) || !entry;
+  if (isNewEntry) return [...entries, entryFrom(line)];
   entry.text = `${entry.text} ${line.trim()}`.trim();
   return entries;
 }
@@ -78,10 +85,21 @@ function rowText(cells) {
   return `${tableEdge} ${cells.join(` ${tableEdge} `)} ${tableEdge}`;
 }
 
+/** @param {NoticeEntry[]} list */
+function listText(list) {
+  return list.map(entryText).join('\n');
+}
+
+/** @param {NonNullable<NoticeBlock['table']>} table */
+function tableText({ headings, rows }) {
+  return [headings, ...rows].map(rowText).join('\n');
+}
+
 /** @param {NoticeBlock} block */
 function blockText(block) {
-  if (block.list) return block.list.map(entryText).join('\n');
-  if (block.table) return [block.table.headings, ...block.table.rows].map(rowText).join('\n');
+  const { list, table } = block;
+  if (list) return listText(list);
+  if (table) return tableText(table);
   return leadText(block);
 }
 

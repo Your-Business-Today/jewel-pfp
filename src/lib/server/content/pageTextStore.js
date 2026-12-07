@@ -21,6 +21,7 @@ export async function readSavedText(pageKey) {
  */
 export function saveText(pageKey, changedText) {
   const hasChanges = Object.keys(changedText).length > 0;
-  if (!hasChanges) return deleteRowsWhere(pageContentTable, forPage(pageKey));
+  const pageFilter = forPage(pageKey);
+  if (!hasChanges) return deleteRowsWhere(pageContentTable, pageFilter);
   return upsertRow(pageContentTable, { page: pageKey, content: changedText, updated_at: new Date().toISOString() }, 'page');
 }
