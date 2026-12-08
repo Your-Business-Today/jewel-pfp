@@ -1,9 +1,10 @@
-// @ts-nocheck — three.js ships no types for this project's checker
+// @ts-nocheck
 import { block, cylinder, metal } from '../meshes.js';
 import { palette } from '../palette.js';
 import { createPart } from '../parts.js';
 import { depths, edges, gaps } from '../measures.js';
 import { doorTypes, everyDoorType } from '../doorTypes.js';
+import { quarterTurn } from '../angles.js';
 
 export const handleHeight = 1.05;
 const plate = { width: 0.04, height: 0.2, depth: 0.008 };
@@ -21,14 +22,14 @@ function addHandle(part, face) {
   const leverMesh = block(leverLength, 0.018, 0.018, palette.steel, metal);
   part.add(leverMesh, plateX - leverLength / 2, handleHeight + 0.04, face.surface + face.outward * 0.05);
   const rose = cylinder(0.01, 0.045, palette.steel, metal);
-  rose.rotation.x = Math.PI / 2;
+  rose.rotateX(quarterTurn);
   part.add(rose, plateX, handleHeight + 0.04, face.surface + face.outward * 0.025);
 }
 
 /** @param {ReturnType<typeof createPart>} part */
 function addCylinder(part) {
   const lockCylinder = cylinder(0.009, 0.064, palette.gold, metal);
-  lockCylinder.rotation.x = Math.PI / 2;
+  lockCylinder.rotateX(quarterTurn);
   part.add(lockCylinder, plateX, handleHeight - 0.05, depths.leafCentre);
 }
 

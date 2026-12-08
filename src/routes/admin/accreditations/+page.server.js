@@ -1,5 +1,5 @@
 import { fail } from '@sveltejs/kit';
-import { accreditations } from '$lib/services.js';
+import { accreditations } from '$lib/accreditations.js';
 import { accreditationFields, accreditationsTable } from '$lib/content/listFields.js';
 import { orderedListActions } from '$lib/server/admin/listActions.js';
 import { appendRow, readOrderedList } from '$lib/server/admin/orderedList.js';

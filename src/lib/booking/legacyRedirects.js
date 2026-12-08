@@ -1,4 +1,4 @@
-import { site } from '$lib/services.js';
+import { site } from '$lib/company.js';
 
 export const legacyBookingHost = 'book.jewelpfp.co.uk';
 

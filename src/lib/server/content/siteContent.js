@@ -1,4 +1,5 @@
-import { accreditations, services } from '$lib/services.js';
+import { accreditations } from '$lib/accreditations.js';
+import { services } from '$lib/services.js';
 import { accreditationsFromRows, servicesFromRows } from '$lib/content/lists.js';
 import { pageText } from '$lib/content/pageText.js';
 import { companyFrom, contactFrom } from '$lib/content/siteDetails.js';
