@@ -300,5 +300,18 @@
   },
   "score": {
     "elements": {}
+  },
+  "connectorCoverage": {
+    "connectorGlobs": [
+      "src/lib/server/mcp/**/*.ts",
+      "src/routes/mcp/**/*.ts"
+    ],
+    "commandPatterns": [
+      "\\.from\\([^)]*\\)\\s*\\.(?:insert|update|upsert|delete)\\(",
+      "\\.rpc\\(",
+      "\\binsert\\s+into\\b",
+      "\\bdelete\\s+from\\b"
+    ],
+    "exemptGlobs": []
   }
 }
