@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T04:45:10+00:00",
-  "kitVersion": "1.61.0",
+  "generatedAt": "2026-12-12T02:10:21+00:00",
+  "kitVersion": "1.62.0",
   "score": {
     "overall": 100.0,
     "groups": [
@@ -26,6 +26,11 @@
       },
       {
         "group": "Input validation",
+        "score": null,
+        "weight": 0
+      },
+      {
+        "group": "Connector coverage",
         "score": null,
         "weight": 0
       }
@@ -243,6 +248,17 @@
         "isMeasured": false,
         "offenders": 0,
         "score": null
+      },
+      {
+        "key": "commandsWithoutConnector",
+        "label": "Commands the site offers that the connector does not",
+        "group": "Connector coverage",
+        "weight": 8,
+        "zeroAt": 0.5,
+        "unit": "site commands",
+        "isMeasured": false,
+        "offenders": null,
+        "score": null
       }
     ]
   },
@@ -331,6 +347,9 @@
       "writeDoors": 0,
       "unvalidatedDoors": 0,
       "looserLimits": 0
+    },
+    "connectorCoverage": {
+      "skipped": "no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there"
     },
     "fileAreas": {
       "totalFiles": 411,
@@ -1080,6 +1099,15 @@
       "offenders": {
         "handRolled": [],
         "boxedWidgets": []
+      }
+    },
+    "connectorCoverage": {
+      "name": "connectorCoverage",
+      "summary": {
+        "skipped": "no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there"
+      },
+      "offenders": {
+        "withoutConnector": []
       }
     },
     "fileAreas": {
