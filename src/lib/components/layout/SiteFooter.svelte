@@ -1,6 +1,7 @@
 <script>
   import { privacyNotice } from '$lib/privacy/notice.js';
   import { brandLogo } from '$lib/brand.js';
+  import { beforeYouBuyPath } from '$lib/beforeYouBuy/content.js';
 
   /** @type {{ contact: Record<string, any> }} */
   let { contact } = $props();
@@ -22,6 +23,9 @@
         <li><a href="tel:{contact.mobile.replaceAll(' ', '')}" class="hover:text-gold">{contact.mobile}</a></li>
         <li class="pt-2">
           <a href={contact.booking} class="text-gold hover:underline">Book a £99 fire door survey</a>
+        </li>
+        <li>
+          <a href={beforeYouBuyPath} class="text-gold hover:underline">Fire Door Check Before You Buy</a>
         </li>
       </ul>
     </div>
