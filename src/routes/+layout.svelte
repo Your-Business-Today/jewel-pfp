@@ -6,6 +6,7 @@
   import '../app.css';
   import { page } from '$app/state';
   import { site } from '$lib/company.js';
+  import { beforeYouBuyPath } from '$lib/beforeYouBuy/content.js';
   import SiteHeader from '$lib/components/layout/SiteHeader.svelte';
   import SiteFooter from '$lib/components/layout/SiteFooter.svelte';
   let { children, data } = $props();
@@ -15,6 +16,7 @@
     { label: 'Home', href: '/' },
     { label: 'Services', href: '/services' },
     { label: 'Fire Doors', href: '/door-explainer' },
+    { label: 'Buying a Flat?', href: beforeYouBuyPath },
     { label: 'Contact', href: '/contact' },
     { label: 'Apartment Bookings', href: contact.booking }
   ]);
