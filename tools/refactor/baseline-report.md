@@ -1,6 +1,6 @@
 # Refactor audit
 
-Generated 2026-12-13 07:53 UTC.
+Generated 2026-12-16 08:15 UTC.
 
 ## Headline
 
@@ -43,16 +43,16 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 
 | Area | Files | Of which audited source | Source lines |
 | --- | --- | --- | --- |
-| tooling | 130 | 0 | 0 |
+| tooling | 133 | 0 | 0 |
 | shared | 106 | 106 | 3,347 |
 | frontend | 83 | 77 | 2,404 |
 | backend | 40 | 40 | 1,374 |
-| tests | 22 | 0 | 0 |
-| docs | 18 | 0 | 0 |
+| tests | 24 | 0 | 0 |
+| docs | 17 | 0 | 0 |
 | infrastructure | 13 | 0 | 0 |
 | database | 3 | 0 | 0 |
 | api | 1 | 1 | 10 |
-| **whole repository** | **416** | **224** | **7,135** |
+| **whole repository** | **420** | **224** | **7,135** |
 
 ## Summary
 
@@ -75,7 +75,7 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | inputValidation | schemaTables: 6, limitedColumns: 0, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
 | connectorCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
 | siteCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
-| fileAreas | totalFiles: 416, tooling: 130, shared: 106, frontend: 83, backend: 40, tests: 22, docs: 18, infrastructure: 13, database: 3, api: 1 |
+| fileAreas | totalFiles: 420, tooling: 133, shared: 106, frontend: 83, backend: 40, tests: 24, docs: 17, infrastructure: 13, database: 3, api: 1 |
 
 ## Against the baseline
 

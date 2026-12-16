@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T07:53:52+00:00",
-  "kitVersion": "1.66.0",
+  "generatedAt": "2026-12-16T08:15:43+00:00",
+  "kitVersion": "1.67.0",
   "score": {
     "overall": 100.0,
     "groups": [
@@ -366,13 +366,13 @@
       "skipped": "no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there"
     },
     "fileAreas": {
-      "totalFiles": 416,
-      "tooling": 130,
+      "totalFiles": 420,
+      "tooling": 133,
       "shared": 106,
       "frontend": 83,
       "backend": 40,
-      "tests": 22,
-      "docs": 18,
+      "tests": 24,
+      "docs": 17,
       "infrastructure": 13,
       "database": 3,
       "api": 1
@@ -1136,13 +1136,13 @@
     "fileAreas": {
       "name": "fileAreas",
       "summary": {
-        "totalFiles": 416,
-        "tooling": 130,
+        "totalFiles": 420,
+        "tooling": 133,
         "shared": 106,
         "frontend": 83,
         "backend": 40,
-        "tests": 22,
-        "docs": 18,
+        "tests": 24,
+        "docs": 17,
         "infrastructure": 13,
         "database": 3,
         "api": 1
@@ -1150,7 +1150,7 @@
       "offenders": [
         {
           "area": "tooling",
-          "files": 130,
+          "files": 133,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -1174,13 +1174,13 @@
         },
         {
           "area": "tests",
-          "files": 22,
+          "files": 24,
           "sourceFiles": 0,
           "sourceLines": 0
         },
         {
           "area": "docs",
-          "files": 18,
+          "files": 17,
           "sourceFiles": 0,
           "sourceLines": 0
         },
