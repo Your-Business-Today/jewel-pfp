@@ -12,9 +12,9 @@
       <img src={brandLogo.src} alt={brandLogo.alt} width={brandLogo.width} height={brandLogo.height} class="h-10 w-auto" />
     </a>
 
-    <div class="hidden md:flex items-center gap-8">
+    <div class="hidden lg:flex items-center gap-8">
       {#each nav as item}
-        <a href={item.href} class="text-sm text-paper/80 hover:text-gold transition-colors">{item.label}</a>
+        <a href={item.href} class="text-sm text-paper/80 hover:text-gold transition-colors whitespace-nowrap">{item.label}</a>
       {/each}
       <a
         href="tel:{contact.phone.replaceAll(' ', '')}"
@@ -25,7 +25,7 @@
     </div>
 
     <button
-      class="md:hidden text-xs uppercase tracking-widest2 border border-hairline px-3 py-2"
+      class="lg:hidden text-xs uppercase tracking-widest2 border border-hairline px-3 py-2"
       onclick={() => (menuOpen = !menuOpen)}
       aria-expanded={menuOpen}
       aria-label="Toggle menu"
@@ -35,7 +35,7 @@
   </nav>
 
   {#if menuOpen}
-    <div class="md:hidden border-t border-hairline px-6 py-4 flex flex-col gap-4 bg-ink">
+    <div class="lg:hidden border-t border-hairline px-6 py-4 flex flex-col gap-4 bg-ink">
       {#each nav as item}
         <a href={item.href} class="text-sm" onclick={() => (menuOpen = false)}>{item.label}</a>
       {/each}
