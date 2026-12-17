@@ -1,6 +1,6 @@
 # Refactor audit
 
-Generated 2026-12-16 08:15 UTC.
+Generated 2026-12-17 00:26 UTC.
 
 ## Headline
 
@@ -16,11 +16,11 @@ Generated 2026-12-16 08:15 UTC.
 | Functions over the line limit | 0 in 268 functions | 100.0% | 8 | 25% of functions |
 | Else blocks | 0 in 146 branches | 100.0% | 5 | 50% of branches |
 | Duplication % | 0 | 100.0% | 8 | 20 |
-| Explanatory comment lines | 0 in 7.13 thousand lines | 100.0% | 4 | 50 per thousand lines |
-| Inline magic values | 0 in 7.13 thousand lines | 100.0% | 4 | 20 per thousand lines |
+| Explanatory comment lines | 0 in 7.14 thousand lines | 100.0% | 4 | 50 per thousand lines |
+| Inline magic values | 0 in 7.14 thousand lines | 100.0% | 4 | 20 per thousand lines |
 | Orphan components and functions | 0 in 323 components and functions | 100.0% | 4 | 10% of components and functions |
-| Long member chain lines | 0 in 7.13 thousand lines | 100.0% | 4 | 30 per thousand lines |
-| Deeply indented lines | 0 in 7.13 thousand lines | 100.0% | 4 | 30 per thousand lines |
+| Long member chain lines | 0 in 7.14 thousand lines | 100.0% | 4 | 30 per thousand lines |
+| Deeply indented lines | 0 in 7.14 thousand lines | 100.0% | 4 | 30 per thousand lines |
 | Overlong function names | 0 in 268 functions | 100.0% | 4 | 10% of functions |
 | **Design pattern file count** | | **100.0%** | **10** | |
 | Files the patterns predict but are missing | 0 in 13 predicted files | 100.0% | 10 | 50% of predicted files |
@@ -36,6 +36,8 @@ Generated 2026-12-16 08:15 UTC.
 | **Connector coverage** | | **not measured** | **0** | |
 | Commands the site offers that the connector does not | not measured | not measured | — | 50% of site commands |
 | Commands the connector offers that the site does not | not measured | not measured | — | 50% of connector commands |
+| **Story** | | **not measured** | **0** | |
+| Places the code does not read as its story | not measured | not measured | — | 5 per thousand lines read |
 
 Each element scores 100% with no offenders and falls in a straight line to 0% when its offenders, measured against the size of the codebase, reach the figure in the last column. The score is the weighted average of the elements that could be measured; an element that could not be measured lends its weight to the rest. Weights and zero points are set in `tools/refactor/rules.json` under `score.elements`. The offenders behind every reading are in `tools/refactor/audit-output/audit.json` once the audit has run there; git ignores it.
 
@@ -45,24 +47,24 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | --- | --- | --- | --- |
 | tooling | 133 | 0 | 0 |
 | shared | 106 | 106 | 3,347 |
-| frontend | 83 | 77 | 2,404 |
+| frontend | 83 | 77 | 2,410 |
 | backend | 40 | 40 | 1,374 |
 | tests | 24 | 0 | 0 |
 | docs | 17 | 0 | 0 |
 | infrastructure | 13 | 0 | 0 |
 | database | 3 | 0 | 0 |
 | api | 1 | 1 | 10 |
-| **whole repository** | **420** | **224** | **7,135** |
+| **whole repository** | **420** | **224** | **7,141** |
 
 ## Summary
 
 | Check | Key figures |
 | --- | --- |
-| fileLength | limit: 100, filesOverLimit: 0, totalFiles: 224, totalLines: 7135, worstFileLines: 0, worstFileTimesOverLimit: 0.0 |
+| fileLength | limit: 100, filesOverLimit: 0, totalFiles: 224, totalLines: 7141, worstFileLines: 0, worstFileTimesOverLimit: 0.0 |
 | functionShape | limit: 30, functionsOverLimit: 0, totalFunctions: 268, elseBlocks: 0, ifBlocks: 146, measurementIsHeuristic: True |
 | functionNames | overlongFunctionNames: 0, maxWords: 5, maxLength: 40 |
 | accessorNames | gluedAccessorNames: 0, measurementIsHeuristic: True |
-| duplication | clones: 0, duplicatedLines: 0, totalLines: 7027, duplicatedPercentage: 0.0 |
+| duplication | clones: 0, duplicatedLines: 0, totalLines: 7035, duplicatedPercentage: 0.0 |
 | naming | bannedAbbreviationHits: 0, unprefixedBooleans: 5 |
 | comments | explanatoryCommentLines: 0, filesWithComments: 0, taskMarkers: 0 |
 | magicValues | inlineHexColours: 0, inlineStyleAttributes: 0, repeatedStringLiterals: 0 |
@@ -75,6 +77,7 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | inputValidation | schemaTables: 6, limitedColumns: 0, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
 | connectorCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
 | siteCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
+| story | skipped: no readability reading yet: say "Run the readability test" to take one |
 | fileAreas | totalFiles: 420, tooling: 133, shared: 106, frontend: 83, backend: 40, tests: 24, docs: 17, infrastructure: 13, database: 3, api: 1 |
 
 ## Against the baseline
