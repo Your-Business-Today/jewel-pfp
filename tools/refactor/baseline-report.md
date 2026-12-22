@@ -1,6 +1,6 @@
 # Refactor audit
 
-Generated 2026-12-17 00:26 UTC.
+Generated 2026-12-21 01:53 UTC.
 
 ## Headline
 
@@ -45,16 +45,16 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 
 | Area | Files | Of which audited source | Source lines |
 | --- | --- | --- | --- |
-| tooling | 133 | 0 | 0 |
+| tooling | 137 | 0 | 0 |
 | shared | 106 | 106 | 3,347 |
 | frontend | 83 | 77 | 2,410 |
 | backend | 40 | 40 | 1,374 |
-| tests | 24 | 0 | 0 |
-| docs | 17 | 0 | 0 |
+| tests | 25 | 0 | 0 |
+| docs | 18 | 0 | 0 |
 | infrastructure | 13 | 0 | 0 |
 | database | 3 | 0 | 0 |
 | api | 1 | 1 | 10 |
-| **whole repository** | **420** | **224** | **7,141** |
+| **whole repository** | **426** | **224** | **7,141** |
 
 ## Summary
 
@@ -74,11 +74,11 @@ Each element scores 100% with no offenders and falls in a straight line to 0% wh
 | designPatterns | roleFamilies: 5, predictedFiles: 13, predictedFilesMissing: 0, entities: 0, entitiesOutOfRange: 0, entitiesAccepted: 0, measurementIsHeuristic: True |
 | inventory | pages: 19, components: 55, orphanComponents: 0, averagePageLines: 44 |
 | siteDefinition | skipped: no siteDefinition catalogue in rules.json |
-| inputValidation | schemaTables: 6, limitedColumns: 0, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
+| inputValidation | schemaTables: 6, limitedColumns: 19, writeDoors: 0, unvalidatedDoors: 0, looserLimits: 0 |
 | connectorCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
 | siteCoverage | skipped: no file matches connectorCoverage.connectorGlobs in rules.json; a repository with an MCP server names its files there |
 | story | skipped: no readability reading yet: say "Run the readability test" to take one |
-| fileAreas | totalFiles: 420, tooling: 133, shared: 106, frontend: 83, backend: 40, tests: 24, docs: 17, infrastructure: 13, database: 3, api: 1 |
+| fileAreas | totalFiles: 426, tooling: 137, shared: 106, frontend: 83, backend: 40, tests: 25, docs: 18, infrastructure: 13, database: 3, api: 1 |
 
 ## Against the baseline
 

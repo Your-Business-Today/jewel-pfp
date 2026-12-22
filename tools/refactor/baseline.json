@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T00:26:46+00:00",
-  "kitVersion": "1.71.3",
+  "generatedAt": "2026-12-21T01:53:39+00:00",
+  "kitVersion": "1.73.9",
   "score": {
     "overall": 100.0,
     "groups": [
@@ -370,7 +370,7 @@
     },
     "inputValidation": {
       "schemaTables": 6,
-      "limitedColumns": 0,
+      "limitedColumns": 19,
       "writeDoors": 0,
       "unvalidatedDoors": 0,
       "looserLimits": 0
@@ -385,13 +385,13 @@
       "skipped": "no readability reading yet: say \"Run the readability test\" to take one"
     },
     "fileAreas": {
-      "totalFiles": 420,
-      "tooling": 133,
+      "totalFiles": 426,
+      "tooling": 137,
       "shared": 106,
       "frontend": 83,
       "backend": 40,
-      "tests": 24,
-      "docs": 17,
+      "tests": 25,
+      "docs": 18,
       "infrastructure": 13,
       "database": 3,
       "api": 1
@@ -1155,13 +1155,13 @@
     "fileAreas": {
       "name": "fileAreas",
       "summary": {
-        "totalFiles": 420,
-        "tooling": 133,
+        "totalFiles": 426,
+        "tooling": 137,
         "shared": 106,
         "frontend": 83,
         "backend": 40,
-        "tests": 24,
-        "docs": 17,
+        "tests": 25,
+        "docs": 18,
         "infrastructure": 13,
         "database": 3,
         "api": 1
@@ -1169,7 +1169,7 @@
       "offenders": [
         {
           "area": "tooling",
-          "files": 133,
+          "files": 137,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -1193,13 +1193,13 @@
         },
         {
           "area": "tests",
-          "files": 24,
+          "files": 25,
           "sourceFiles": 0,
           "sourceLines": 0
         },
         {
           "area": "docs",
-          "files": 17,
+          "files": 18,
           "sourceFiles": 0,
           "sourceLines": 0
         },
@@ -1227,7 +1227,7 @@
       "name": "inputValidation",
       "summary": {
         "schemaTables": 6,
-        "limitedColumns": 0,
+        "limitedColumns": 19,
         "writeDoors": 0,
         "unvalidatedDoors": 0,
         "looserLimits": 0
